@@ -1,5 +1,5 @@
 // THP Call RR service worker — auto-generated, do not edit by hand.
-const VERSION = '2026-12-20.1797781923';
+const VERSION = '2026-12-20.1797782481';
 const CACHE = 'thp-call-' + VERSION;
 const PRECACHE_URLS = ['./', './index.html'];
 
